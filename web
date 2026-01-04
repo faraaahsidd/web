@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Launching Soon</title>
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap');
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        overflow: hidden;
+        background: #0f0c29;
+        background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+        color: white;
+        text-align: center;
+    }
+
+    h1 {
+        font-size: 4rem;
+        position: relative;
+        animation: floatText 3s ease-in-out infinite;
+        z-index: 2;
+    }
+
+    p {
+        font-size: 1.5rem;
+        margin-top: 20px;
+        animation: fadeIn 3s ease-in-out infinite alternate;
+        z-index: 2;
+    }
+
+    /* Floating animation for main text */
+    @keyframes floatText {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-20px); }
+    }
+
+    @keyframes fadeIn {
+        0% { opacity: 0.5; }
+        100% { opacity: 1; }
+    }
+
+    /* Floating shapes */
+    .shape {
+        position: absolute;
+        border-radius: 50%;
+        opacity: 0.3;
+        animation: floatShape linear infinite;
+        z-index: 1;
+    }
+
+    .shape1 {
+        width: 100px;
+        height: 100px;
+        background: #ff6b6b;
+        top: 20%;
+        left: 10%;
+        animation-duration: 15s;
+    }
+
+    .shape2 {
+        width: 150px;
+        height: 150px;
+        background: #6bc1ff;
+        top: 60%;
+        left: 70%;
+        animation-duration: 20s;
+    }
+
+    .shape3 {
+        width: 80px;
+        height: 80px;
+        background: #ffd36b;
+        top: 40%;
+        left: 50%;
+        animation-duration: 12s;
+    }
+
+    @keyframes floatShape {
+        0% { transform: translateY(0) translateX(0) rotate(0deg); }
+        50% { transform: translateY(-50px) translateX(30px) rotate(180deg); }
+        100% { transform: translateY(0) translateX(0) rotate(360deg); }
+    }
+</style>
+</head>
+<body>
+    <div>
+        <h1>We’re Launching Soon!</h1>
+        <p>Something amazing is on the way. Stay tuned!</p>
+    </div>
+
+    <!-- Animated shapes -->
+    <div class="shape shape1"></div>
+    <div class="shape shape2"></div>
+    <div class="shape shape3"></div>
+</body>
+</html>
